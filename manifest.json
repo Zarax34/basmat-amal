@@ -1,0 +1,21 @@
+{
+  "short_name": "مركز بسمة أمل",
+  "name": "مركز بسمة أمل للتدريب",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f3e8ff",
+  "theme_color": "#8B5CF6",
+  "description": "تطبيق لإدارة مركز بسمة أمل للتدريب والدورات التعليمية.",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
