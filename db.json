@@ -1,0 +1,53 @@
+{
+  "users": {
+    "admin": { "username": "admin", "password": "admin123", "role": "admin", "name": "مدير النظام" },
+    "teacher1": { "username": "teacher1", "password": "teacher123", "role": "teacher", "name": "أحمد محمد", "specialty": "البرمجة" },
+    "student1": { "username": "student1", "password": "student123", "role": "student", "name": "سارة علي", "age": 22, "phone": "0501234567", "location": "الرياض", "email": "sara@example.com" }
+  },
+  "courses": [
+    {
+      "id": 1,
+      "title": "دورة البرمجة بلغة JavaScript",
+      "description": "تعلم أساسيات ومتقدم البرمجة بلغة JavaScript",
+      "instructor": "أحمد محمد",
+      "duration": "6 أسابيع",
+      "schedule": "السبت والثلاثاء 5:00 - 7:00 مساءً",
+      "startDate": "2024-02-01",
+      "endDate": "2024-03-15",
+      "seats": 20,
+      "enrolledStudents": [],
+      "category": "برمجة",
+      "level": "مبتدئ",
+      "price": "500 ريال",
+      "status": "active",
+      "isOnline": false,
+      "meetingLink": ""
+    },
+    {
+      "id": 2,
+      "title": "دورة التسويق الإلكتروني",
+      "description": "استراتيجيات التسويق الرقمي ووسائل التواصل الاجتماعي",
+      "instructor": "فاطمة حسن",
+      "duration": "4 أسابيع",
+      "schedule": "الأحد والأربعاء 6:00 - 8:00 مساءً",
+      "startDate": "2024-01-01",
+      "endDate": "2024-01-28",
+      "seats": 15,
+      "enrolledStudents": [],
+      "category": "تسويق",
+      "level": "متوسط",
+      "price": "400 ريال",
+      "status": "completed",
+      "isOnline": true,
+      "meetingLink": "https://zoom.us/j/example123"
+    }
+  ],
+  "announcements": [],
+  "centerSettings": {
+    "logo": "",
+    "centerName": "مركز بسمة أمل"
+  },
+  "registrationRequests": [],
+  "notifications": [],
+  "attendance": {}
+}
